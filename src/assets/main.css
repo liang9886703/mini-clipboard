@@ -1,0 +1,23 @@
+:root { font-family: 'SF Pro Rounded', 'PingFang SC', 'Hiragino Sans GB', sans-serif; color: #304a40; background: transparent; font-synthesis: none; color-scheme: light; --ink: #304a40; --muted: #62766c; --accent: #356b53; --line: #304a401c; --wash: #dce8dd; --selected: #e0eddf; --surface: #f9fcf4; --panel: rgba(249,252,244,.86); --mono: 'SFMono-Regular', Menlo, monospace; }
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; width: 100%; margin: 0; overflow: hidden; background: transparent; }
+body { font-size: 13px; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; -webkit-app-region: no-drag; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+button, input, textarea, select { outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); }
+kbd, code { font-family: var(--mono); font-size: 10px; }
+.icon-button { width: 34px; height: 34px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.icon-button:hover:not(:disabled) { background: var(--wash); }
+.outline, .solid, .danger-button { border: 1px solid var(--line); padding: 8px 12px; border-radius: 9px; font-size: 12px; min-height: 34px; }
+.outline:hover:not(:disabled) { background: var(--wash); }
+.solid { background: var(--accent); color: var(--surface); border-color: transparent; }
+.danger-button { color: #9b4c45; background: #f4e5de; }
+.field { display: flex; flex-direction: column; gap: 7px; margin: 12px 0; font-size: 11px; color: var(--muted); }
+.field input, .field select, .field textarea { width: 100%; border: 1px solid var(--line); border-radius: 10px; background: #ffffff8c; padding: 9px 10px; color: var(--ink); font-size: 12px; }
+.field textarea { resize: vertical; min-height: 100px; font-family: var(--mono); line-height: 1.6; }
+.help { font-size: 11px; color: var(--muted); line-height: 1.8; overflow-wrap: anywhere; }
+.sheet-actions { display: flex; gap: 8px; margin-top: 14px; }
+.status-error { color: #9b4c45; font-size: 11px; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
